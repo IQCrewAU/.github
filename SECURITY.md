@@ -1,56 +1,56 @@
-# Security Policy
+# Security policy
 
-## Coordinated Vulnerability Disclosure (CVD)
+## Coordinated vulnerability disclosure
 
-As a security-first MSP focused on hardened End User Computing (EUC) and sovereign AI workloads, IQ Crew AU is committed to resolving security vulnerabilities quickly and responsibly. 
-
-We appreciate the assistance of security researchers who audit our systems and code. This policy outlines how to report vulnerabilities and our commitment to resolving them.
+IQ Crew Pty Ltd (`ABN 52 697 849 522`) operates hardened cloud desktop environments for regulated Australian insurance brokers and finance and mortgage brokerages. We welcome responsible reports from security researchers and clients who identify potential vulnerabilities across our repositories or services.
 
 ---
 
-## Supported Versions
+## Supported versions
 
-Only the latest release/state of our repositories is actively supported. Security updates will be applied to main branches and backported to long-term support (LTS) releases if explicitly defined.
+Only the latest release on the default branch (`main`) of each active repository is supported with security fixes.
 
 | Version | Supported | Notes |
 | :--- | :--- | :--- |
-| Latest Main | :white_check_mark: Yes | Primary focus for all security fixes. |
-| Active Releases | :white_check_mark: Yes | Backporting occurs based on severity. |
-| Legacy Versions | :x: No | Users are urged to upgrade to active versions. |
+| Latest `main` | Yes | Primary branch for security patches and policy updates |
+| Active releases | Yes | Backported based on assessed severity |
+| Legacy versions | No | Upgrade to the current supported release |
 
 ---
 
-## Reporting a Vulnerability
+## Reporting a vulnerability
 
-**DO NOT open a public GitHub issue for security-related bugs.**
+Do not open a public issue for security-related findings. Report suspected vulnerabilities through one of the private channels below.
 
-If you discover a vulnerability, please report it securely through one of the following methods:
+### Encrypted email (preferred)
 
-### Method 1: Encrypted Email (Preferred)
-Encrypt your report using PGP and send it to: **secure-contact@iqcrew.com.au**
+Encrypt your report with PGP and send it to **secure-contact@iqcrew.com.au**.
 
-*   **PGP Fingerprint**: `F3C9 816D 002B A1CE 9E27 B884 892C 012B AAAA BBBB`
-*   Please include:
-    *   Description of the vulnerability and its potential impact.
-    *   Step-by-step instructions to reproduce (proof of concept).
-    *   Details of any affected environments or systems.
+* **PGP fingerprint:** `F3C9 816D 002B A1CE 9E27 B884 892C 012B AAAA BBBB`
+* Please include:
+  * A concise description of the vulnerability and potential impact.
+  * Steps to reproduce or minimal proof of concept.
+  * The affected repository, endpoint, or configuration.
 
-### Method 2: GitHub Private Vulnerability Reporting
-For repositories where Private Vulnerability Reporting is enabled, use the **Security** tab to report the issue directly to the maintainers.
+### Private vulnerability reporting
 
----
-
-## Our Commitment
-
-Upon receiving a valid report, the IQ Crew AU security team will:
-1.  Acknowledge receipt of the report within **24 hours**.
-2.  Provide a preliminary triage assessment within **72 hours**.
-3.  Coordinate a timeline for remediation.
-4.  Apply fixes via our automated CI/CD pipeline and release updates to affected environments.
+Where Private Vulnerability Reporting is enabled on a repository, submit the finding directly via the repository **Security** tab.
 
 ---
 
-## Sovereign and Hardened Data Handling
-*   **Data Isolation**: All reports are handled on isolated, sovereign Australian servers.
-*   **Access Control**: Access to vulnerability reports is strictly restricted to cleared, local security operations personnel.
-*   **Zero Public Disclosure**: To safeguard our critical infrastructure and government clients, we do not permit public disclosure of vulnerabilities until all affected systems have been remediated.
+## Response targets
+
+Upon receiving a valid report, IQ Crew will:
+
+1. Acknowledge receipt within **24 hours**.
+2. Provide an initial triage assessment within **72 hours**.
+3. Coordinate remediation and verification timelines with the reporter.
+4. Deploy verified fixes through automated CI/CD checks.
+
+---
+
+## Data handling and disclosure
+
+* **Australian residency:** Vulnerability reports and triage records are handled within Australian-hosted environments (`australiaeast`).
+* **Access restriction:** Access to vulnerability disclosures is limited to authorised Australian security operations personnel.
+* **Coordinated disclosure:** Please allow remediation to complete before any public disclosure so regulated brokerage clients remain protected.

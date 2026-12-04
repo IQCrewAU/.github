@@ -1,85 +1,53 @@
-# IQ Crew AU
+# IQ Crew
 
-<!-- Header section with premium badges and style -->
-<p align="center">
-  <a href="https://github.com/IQCrewAU">
-    <img src="https://img.shields.io/badge/Sovereign-Australia-blue.svg?style=for-the-badge&color=002F6C" alt="Sovereign Australia" />
-  </a>
-  <a href="https://github.com/IQCrewAU">
-    <img src="https://img.shields.io/badge/Compliance-ASD_Essential_Eight_L3-gold.svg?style=for-the-badge&color=D4AF37" alt="Essential Eight Level 3 Compliance" />
-  </a>
-  <a href="https://github.com/IQCrewAU">
-    <img src="https://img.shields.io/badge/Focus-Hardened_EUC_%26_AI-black.svg?style=for-the-badge&color=111111" alt="Hardened EUC & AI" />
-  </a>
-</p>
+## Extend your team, not your risk.
 
-***
+IQ Crew Pty Ltd (`ABN 52 697 849 522`) is an Australian managed service provider purpose-built to make offshore and hybrid teams safe for regulated Australian insurance brokers and finance and mortgage brokerages.
 
-## Executive Overview
-
-**IQ Crew AU** is a boutique Managed Service Provider (MSP) specializing in secured, hardened End User Computing (EUC) and sovereign AI workloads. Based in Australia, we serve government, defense, critical infrastructure, and highly regulated enterprises requiring absolute assurance in data sovereignty, security posture, and workload isolation.
-
-In an era of hyper-escalating state-sponsored cyber threats and complex regulatory landscapes, generic IT management is no longer sufficient. IQ Crew AU designs, deploys, and operates computing environments that are secure by default, resilient by design, and fully sovereign.
+Offshore staff give brokerages capacity to grow, yet unmanaged endpoints, shared logins, and unmonitored file transfers expose client records, aggregator relationships, and licences. We run dedicated, hardened cloud desktop environments hosted in Sydney (`australiaeast`) so your people can work offshore while your data stays onshore and on the record.
 
 ---
 
-## Core Pillars & Specializations
+## Who we serve
 
-```mermaid
-graph TD
-    classDef default fill:#f9f9f9,stroke:#333,stroke-width:1px;
-    classDef primary fill:#e1f5fe,stroke:#0288d1,stroke-width:2px;
-    classDef secondary fill:#efebe9,stroke:#5d4037,stroke-width:2px;
-
-    P1(Hardened EUC) --> |Zero Trust Architecture| E1(Secure Virtual Desktops / AVD)
-    P1 --> |Automated Patching| E2(Essential 8 Compliance)
-    P2(Sovereign AI Workloads) --> |Data Residency| A1(Isolated GPU Compute)
-    P2 --> |Privacy Guaranteed| A2(Local & Fine-Tuned LLMs)
-    P3(Sovereign Security) --> |Continuous Monitoring| S1(Sovereign SOC Integration)
-    P3 --> |Policy as Code| S2(Sovereign Supply Chain Audit)
-
-    class P1,P2,P3 primary;
-    class E1,E2,A1,A2,S1,S2 secondary;
-```
-
-### 1. Hardened End User Computing (EUC)
-We design zero-trust client virtualization and physical endpoint management solutions tailored to the strictest classification levels.
-*   **Hardened Desktops**: Custom operating system builds (Windows, macOS, Linux) optimized for security, with complete driver auditing, strict app control policies, and aggressive hardening profiles.
-*   **Virtual Desktop Infrastructures (VDI)**: High-performance, low-latency, and hardened environments using Azure Virtual Desktop (AVD), Windows 365, or specialized on-premise private clouds.
-*   **Zero-Trust Endpoint Management**: Continuous verification, micro-segmentation at the client level, and integration with passwordless, phish-resistant authentication schemes.
-
-### 2. Sovereign AI Workloads
-Integrating artificial intelligence into business processes requires absolute control over intellectual property and models.
-*   **Private & Isolated LLMs**: Deployment of open-weights and custom models inside your secure boundaries, ensuring training data and prompts never leave your designated sovereign environment.
-*   **Hardened AI Pipelines**: End-to-end security for AI systems, from vector databases and retrieval-augmented generation (RAG) datasets to API endpoints.
-*   **Sovereign GPU Orchestration**: Automated deployment and scaling of secure GPU instances hosted exclusively within Australian sovereign data centers.
-
-### 3. Sovereign Compliance & Governance
-We ensure workloads comply with Australian government frameworks and sovereign data laws.
-*   **ASD Essential Eight**: Hardening of IT environments to Level 3 maturity, implementing strict application control, patch management, restricted admin privileges, and user application hardening.
-*   **IRAP Readiness**: Aligning architectures and evidence structures with the Information Security Manual (ISM) to streamline assessment and certification by IRAP assessors.
-*   **Data Residency & Sovereignty**: Assurances that data, metadata, transit routes, and support personnel reside strictly within Australia.
+* **Australian insurance brokers:** AFSL holders and authorised representatives managing client schedules, claims files, and underwriting submissions with offshore processing teams.
+* **Australian finance and mortgage brokerages:** Credit licensees and aggregator-aligned brokerages handling identity documents, bank statements, and lender portals across onshore and offshore staff.
 
 ---
 
-## The Sovereign Advantage
+## How the platform works
 
-Unlike generalist MSPs, our operational model is optimized for sovereign risk management:
+Every brokerage operates inside its own isolated tenant boundary hosted in Sydney (`australiaeast`). Controls are enforced through configuration as code rather than manual checklists.
 
-| Operational Dimension | Standard MSP | IQ Crew AU |
-| :--- | :--- | :--- |
-| **Data Residency** | Global transit & storage allowed | Strictly restricted to Australian territory |
-| **Support Staff** | Offshore / Follow-the-sun model | Australian citizens with security clearances |
-| **System Hardening** | Basic template-based security | Continuous policy-as-code hardening (Essential 8 L3) |
-| **AI Data Processing** | Multi-tenant public cloud APIs | Single-tenant private environments with isolated data |
-| **Supply Chain Validation** | Standard vendor procurement | Software Bill of Materials (SBOM) & vendor risk auditing |
+* **Hardened cloud desktops:** Dedicated virtual desktops hosted in Sydney (`australiaeast`) with screen-capture protection, session watermarking, and blocked clipboard, local drive, USB, and printer redirection.
+* **Endpoint and session visibility:** Continuous endpoint threat detection paired with onshore Australian session recording and inline data-loss prevention, keeping all recordings and audit telemetry inside Australia.
+* **Optional managed offshore workstations:** Pre-configured locked-down workstation baselines with full-disk encryption, application control, and conditional access for brokerages supplying hardware to offshore staff.
+* **Automated operations and containment:** Self-service joiner, mover, and leaver provisioning alongside automated session logoff and token revocation when high-severity policy or threat events trigger.
 
 ---
 
-## Contact & Collaboration
+## Controls and standards
 
-IQ Crew AU operates on a trust-first foundation. For project engagements, architectural consultations, or vulnerability notifications:
+Our operational controls are structured around the frameworks Australian financial services regulators, insurers, and aggregators audit against:
 
-*   **Secure Communications**: We recommend using PGP-encrypted email for sensitive inquiries.
-*   **PGP Fingerprint**: `F3C9 816D 002B A1CE 9E27 B884 892C 012B AAAA BBBB`
-*   **Inquiries**: secure-contact@iqcrew.com.au
+| Standard or obligation | Operational mechanism |
+| :--- | :--- |
+| **ISO/IEC 27001:2022 alignment** | Isolated per-brokerage tenancy, policy-enforced Australian region residency (`australiaeast`), encrypted storage, and immutable 365-day audit logs |
+| **APRA CPS 234 and CPS 230 alignment** | Continuous posture monitoring, automated containment workflows, documented shared responsibility, and structured operational resilience controls |
+| **ACSC Essential Eight Level 3 alignment** | Application control, internet macro blocking, user application hardening, restricted administrative privileges, phishing-resistant multi-factor authentication, and scheduled OS and application patching |
+| **Privacy Act 1988 (NDB) and AFSL / ASIC obligations** | Onshore Australian data residency, data-loss prevention at the desktop boundary, and monthly `ON THE RECORD` compliance evidence packs |
+
+---
+
+## Client Zero: CFC Finance
+
+We run our own regulated brokerage on the same platform we operate for clients. CFC Finance, the founders' Australian mortgage brokerage, operates live on this architecture every day — every hardening policy, desktop boundary rule, and monthly evidence pack is validated in production on our own team before it reaches another brokerage.
+
+---
+
+## Contact and responsible disclosure
+
+* **Website:** https://iqcrew.com.au
+* **Trust Centre:** https://iqcrew.com.au/trust/
+* **Security and vulnerability disclosure:** secure-contact@iqcrew.com.au
+* **PGP fingerprint:** `F3C9 816D 002B A1CE 9E27 B884 892C 012B AAAA BBBB`
